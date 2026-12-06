@@ -1,9 +1,7 @@
 myHouse is a plugin for the IngeTrazo CAD application that adds architectural modelling tools. You draw walls, place doors and windows in them, and add roofs, floors, stairs and foundations; the plugin builds the 3D elements and keeps them editable. Each element remembers its settings, so you can select it later and change its size, type, material or position.
 
 ## Crediti / Credits
-From version 1.5 onwards, it includes contributions from [@ELadner](https://github.com/ELadner), who is actively participating in improving the program, including at the code level.
-
-This is version 1.6 (myHouse 1.6 in the application).
+From version 1.5 onwards, it includes contributions from [@ELadner](https://github.com/ELadner), who is actively participating in improving the program.
 
 What it can build
 Area	Tools	Guide
